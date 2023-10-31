@@ -1,0 +1,23 @@
+Welcome to the DigiDoodleDance Tutorial! 
+DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a few functions included.
+
+## Requirements for Tutorial
+* Basic Understanding of HTML/CSS & JavaScript
+* Basic Understanding of MVC(Model-View-Controller) applications
+* Microsoft Visual Studio 2022
+
+## Table of Contents
+* Tutorial Overview
+* Getting Started
+* Adding The HTML Canvas Element
+* Manipulating Canvas Element with JavaScript
+> 1. Drawing Functionality
+> 2. Color Functionality
+> 3. Size Functionality
+> 4. Clear Functionality
+
+## Tutorial Overview
+> This is a tutorial to create a pixel art editor using canvas in HTML. The editor will display a blank interactive canvas that the user will be able to create drawings on. It includes a handful of pre-selected colors to choose from, and a color wheel to pick the perfect color. We will include a draw, clear, fill, and save option. The clear option essentially erases everything that is currently on the canvas so you can start over. The fill option will let you fill the entire canvas with a color. When you finish your drawing and select the “save” option, you will be able to save your image locally to a file on your computer.
+
+## Getting Started
+* Go to the code section of this repository and download a ZIP file of the tutorial
