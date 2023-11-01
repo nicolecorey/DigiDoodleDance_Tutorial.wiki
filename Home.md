@@ -23,6 +23,12 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 * Go to the code section of this repository and download a ZIP file of the tutorial
 ![Screenshot 2023-10-31 194923](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/0f6e2442-381f-46a1-b88e-215b3d0d100c)
 
-* Extract the files, the open the Project solution in Visual Studio
+* Extract the files, then open the Project solution in Visual Studio
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/7d975018-d8eb-4b98-b044-f3324bc1018c)
 
+* Note - The View for Pixel has been added, but there is nothing set up to view the page yet.
+* Add Pixel view to to Controllers/HomeController.cs
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ccdec658-0413-4fc8-ac82-1737a68222a1)
+
+* Add a Link in the Views/Shared/_Layout.cshtml
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
