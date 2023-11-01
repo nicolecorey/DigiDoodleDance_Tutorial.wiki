@@ -34,5 +34,6 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
 
 ## Adding the HTML Canvas Element
-* Edit the Views/Home/Pixel.cshtml and add in a <canvas> element - Give it an id so we have something to pass into the Javascript function, as well as a set height and width.
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5351f46a-52b6-43c4-9f91-f535e334169d)
+* Edit the Views/Home/Pixel.cshtml and add in a <canvas> element - Give it an id so we have something to pass into the Javascript function, set height and width, and add a border.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
+
