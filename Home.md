@@ -22,3 +22,7 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 ## Getting Started
 * Go to the code section of this repository and download a ZIP file of the tutorial
 ![Screenshot 2023-10-31 194923](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/0f6e2442-381f-46a1-b88e-215b3d0d100c)
+
+* Extract the files, the open the Project solution in Visual Studio
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/7d975018-d8eb-4b98-b044-f3324bc1018c)
+
