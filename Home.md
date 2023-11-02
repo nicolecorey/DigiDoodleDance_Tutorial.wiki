@@ -43,6 +43,6 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/b91fae93-3d37-4a28-a36a-ad21f40dff2d)
 
 
-### Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners.
+Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners.
 * Lets start with the necessities of what we have already added and want to be modifiable
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/21b5498b-6c95-4173-807e-81860f52a384)
