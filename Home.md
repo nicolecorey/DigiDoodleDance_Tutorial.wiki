@@ -37,6 +37,15 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 * Edit the Views/Home/Pixel.cshtml and add in a canvas element - Give it an id so we have something to pass into the Javascript function, set height and width, and add a border.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
 
+Optional* - Adding the font-awesome library to the App
+* Add the Client side library to the application
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5d8cbc6d-3e7f-45a3-b1fd-5381d308ddd8)
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
+
+* Add link reference to the new font-awsome library
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/7157be61-e0d5-46c3-94dd-f88fa26f2dff)
+
+
 ## Manipulating Canvas Element with JavaScript
 
 * We want to add a color picker and pixel size picker to the Views/Home/Pixel.cshtml to pass and use in the initial JavaScript set-up
