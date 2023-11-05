@@ -59,5 +59,8 @@ Now that we have some variables to pass into JavaScript, lets start building out
 * Lets start with a function called makeGrid(), where we will end up adding everything that will happen in the canvas.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fbef93fc-9a5b-4383-b983-383de9b87bdd)
 
-* Lets pass in the majority of our variables so we can use them with event listeners
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fc6445c3-2dbb-40ce-889e-b7d6bd05c518)
+* Lets pass in the majority of our variables so we can initialize them and use them with event listeners
+> * let drawing=false; initializes a new variable we will use to know if the user is currently drawing on the canvas
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/4fedde10-c9ac-4b36-ab56-dcf7d75259af)
+
+* Now we can start building out event listeners, based on changes that are made to Pixel.cshtml
