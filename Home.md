@@ -83,7 +83,7 @@ Now we can start building out event listeners, based on changes that are made to
 
 ### Fill Functionality
 * To fill, we will do basically the same thing as for clear, but we want to fill it with the currently selected color.
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/093ad572-87e8-46eb-a978-0054f607dad5)
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5b020aa1-002e-4923-bf54-4388b3a24898)
 
 ### Save Functionality
 * To save the canvas as an image locally, you have to do a few things to convert it and save it, the processes are explained in the comments of the following image.
