@@ -48,13 +48,13 @@ Optional* - Adding the font-awesome library to the App
 
 ## Manipulating Canvas Element with JavaScript
 
-* We want to first set up the rest of the HTML page to contain id's and values for the changeable items on the Canvas
+* We want to first set up the rest of the Views/Home/Pixel.cshtml page to contain id's and values for the changeable items on the Canvas
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
 > * The pixelSize input will change whenever the input bar is changed
 > * The colorPicker input will change the selected color when the input is changed
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
 
-Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners.
-* Lets start with the necessities of what we have already added and want to be modifiable
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/21b5498b-6c95-4173-807e-81860f52a384)
+Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners in the wwwroot/js/site.js page.
+* Lets start with a function called makeGrid(), where we will end up adding everything that will happen in the canvas.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fbef93fc-9a5b-4383-b983-383de9b87bdd)
