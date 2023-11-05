@@ -33,6 +33,14 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 * Add a Link in the Views/Shared/_Layout.cshtml
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
 
+Optional* - Adding the font-awesome library to the App
+* Add the Client side library to the application
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5d8cbc6d-3e7f-45a3-b1fd-5381d308ddd8)
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
+
+* Add link reference to the new font-awsome library
+![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
+
 ## Adding the HTML Canvas Element
 * Edit the Views/Home/Pixel.cshtml and add in a canvas element - Give it an id so we have something to pass into the Javascript function, set height and width, and add a border.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
@@ -42,10 +50,8 @@ Optional* - Adding the font-awesome library to the App
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5d8cbc6d-3e7f-45a3-b1fd-5381d308ddd8)
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
 
-* Add link reference to the new font-awsome library
+* Add link reference to the new font-awesome library
 ![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
-
-
 
 ## Manipulating Canvas Element with JavaScript
 
