@@ -54,8 +54,6 @@ Optional* - Adding the font-awesome library to the App
 > * The colorPicker input will change the selected color when the input is changed.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
-### Drawing Functionality
-
 Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners in the wwwroot/js/site.js page.
 * Lets start with a function called makeGrid(), where we will end up adding everything that will happen in the canvas.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fbef93fc-9a5b-4383-b983-383de9b87bdd)
@@ -64,6 +62,8 @@ Now that we have some variables to pass into JavaScript, lets start building out
 > * let drawing=false; initializes a new variable we will use to know if the user is currently drawing on the canvas.
 > * pixelSize is used to parse pixelSizeInput in to an integer value so it can be used for lineWidth later on.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/4fedde10-c9ac-4b36-ab56-dcf7d75259af)
+
+### Drawing Functionality
 
 Now we can start building out event listeners, based on changes that are made to Pixel.cshtml.
 * First we will make listeners for mouse events, that set drawing to either true or false.
@@ -80,3 +80,11 @@ Now we can start building out event listeners, based on changes that are made to
 ### Clear Functionality
 * To clear the canvas, we will get an event listener for the Trash icon button, and when it is clicked we will fill the canvas with white.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1dc7168c-be1e-469d-8aab-3129ca80e47c)
+
+### Fill Functionality
+* To fill, we will do basically the same thing as for clear, but we want to fill it with the currently selected color.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/093ad572-87e8-46eb-a978-0054f607dad5)
+
+### Save Functionality
+* To save the canvas as an image locally, you have to do a few things to convert it and save it, the processes are explained in the comments of the following image.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/174c5c81-6129-4812-8e47-39f611036e0f)
