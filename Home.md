@@ -93,3 +93,7 @@ Now we can start building out event listeners, based on changes that are made to
 
 Save all the changes made and test the app. It should look like this on the Pixel Art page.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/65baf4a4-1696-4b21-9f0b-a136b089b15e)
+
+## Resources and References
+
+W3Schools - https://www.w3schools.com/js/default.asp
