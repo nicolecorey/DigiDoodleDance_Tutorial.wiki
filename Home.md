@@ -12,9 +12,9 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 * Adding The HTML Canvas Element
 * Manipulating Canvas Element with JavaScript
 > 1. Drawing Functionality
-> 2. Color Functionality
-> 3. Size Functionality
-> 4. Clear Functionality
+> 2. Pixel Size Functionality
+> 3. Clear Functionality
+> 4. Save Functionality
 * Resources and References
 ## Tutorial Overview
 > This is a tutorial to create a pixel art editor using canvas in HTML. The editor will display a blank interactive canvas that the user will be able to create drawings on. It includes a handful of pre-selected colors to choose from, and a color wheel to pick the perfect color. We will include a draw, clear, fill, and save option. The clear option essentially erases everything that is currently on the canvas so you can start over. The fill option will let you fill the entire canvas with a color. When you finish your drawing and select the “save” option, you will be able to save your image locally to a file on your computer.
@@ -71,3 +71,8 @@ Now we can start building out event listeners, based on changes that are made to
 
 * Now we can add the main drawing event listener.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/46b4a618-cec2-4a05-8c9b-21e42439d9b2)
+
+### Pixel Size Functionality
+
+* To make the size change when the input changes, we must make an even listener for that input.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1add0ba3-eaae-4e99-8e7d-2ca1fcf6b796)
