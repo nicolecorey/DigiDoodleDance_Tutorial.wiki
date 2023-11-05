@@ -43,7 +43,8 @@ Optional* - Adding the font-awesome library to the App
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
 
 * Add link reference to the new font-awsome library
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/7157be61-e0d5-46c3-94dd-f88fa26f2dff)
+![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
+
 
 
 ## Manipulating Canvas Element with JavaScript
