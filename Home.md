@@ -89,5 +89,8 @@ Now we can start building out event listeners, based on changes that are made to
 * To save the canvas as an image locally, you have to do a few things to convert it and save it, the processes are explained in the comments of the following image.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/174c5c81-6129-4812-8e47-39f611036e0f)
 
-Now call makeGrid() below the function to initialize the function when the page is loaded.
+* Now call makeGrid() below the function to initialize the function when the page is loaded.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1837164a-f2b7-481e-8fa9-4f797944421d)
+
+Save all the changes made and test the app. It should look like this on the Pixel Art page.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/65baf4a4-1696-4b21-9f0b-a136b089b15e)
