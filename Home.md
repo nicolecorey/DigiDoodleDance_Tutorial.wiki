@@ -76,3 +76,7 @@ Now we can start building out event listeners, based on changes that are made to
 
 * To make the size change when the input changes, we must make an even listener for that input.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1add0ba3-eaae-4e99-8e7d-2ca1fcf6b796)
+
+### Clear Functionality
+* To clear the canvas, we will get an event listener for the Trash icon button, and when it is clicked we will fill the canvas with white.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1dc7168c-be1e-469d-8aab-3129ca80e47c)
