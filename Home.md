@@ -20,25 +20,25 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 > This is a tutorial to create a pixel art editor using canvas in HTML. The editor will display a blank interactive canvas that the user will be able to create drawings on. It includes a handful of pre-selected colors to choose from, and a color wheel to pick the perfect color. We will include a draw, clear, fill, and save option. The clear option essentially erases everything that is currently on the canvas so you can start over. The fill option will let you fill the entire canvas with a color. When you finish your drawing and select the “save” option, you will be able to save your image locally to a file on your computer.
 
 ## Getting Started
-* Go to the code section of this repository and download a ZIP file of the tutorial
+* Go to the code section of this repository and download a ZIP file of the tutorial.
 ![Screenshot 2023-10-31 194923](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/0f6e2442-381f-46a1-b88e-215b3d0d100c)
 
-* Extract the files, then open the Project solution in Visual Studio
+* Extract the files, then open the Project solution in Visual Studio.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/7d975018-d8eb-4b98-b044-f3324bc1018c)
 
 * Note - The View for Pixel has been added, but there is nothing set up to view the page yet.
-* Add Pixel view to to Controllers/HomeController.cs
+* Add Pixel view to to Controllers/HomeController.cs.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ccdec658-0413-4fc8-ac82-1737a68222a1)
 
 * Add a Link in the Views/Shared/_Layout.cshtml
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
 
 Optional* - Adding the font-awesome library to the App
-* Add the Client side library to the application
+* Add the Client side library to the application.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5d8cbc6d-3e7f-45a3-b1fd-5381d308ddd8)
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
 
-* Add link reference to the new font-awesome library
+* Add link reference to the new font-awesome library.
 ![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
 
 ## Adding the HTML Canvas Element
@@ -48,19 +48,26 @@ Optional* - Adding the font-awesome library to the App
 
 ## Manipulating Canvas Element with JavaScript
 
-* We want to first set up the rest of the Views/Home/Pixel.cshtml page to contain id's and values for the changeable items on the Canvas
+* We want to first set up the rest of the Views/Home/Pixel.cshtml page to contain id's and values for the changeable items on the Canvas.
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
-> * The pixelSize input will change whenever the input bar is changed
-> * The colorPicker input will change the selected color when the input is changed
+> * The pixelSize input will change whenever the input bar is changed.
+> * The colorPicker input will change the selected color when the input is changed.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
+### Drawing Functionality
 
 Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners in the wwwroot/js/site.js page.
 * Lets start with a function called makeGrid(), where we will end up adding everything that will happen in the canvas.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fbef93fc-9a5b-4383-b983-383de9b87bdd)
 
-* Lets pass in the majority of our variables so we can initialize them and use them with event listeners
-> * let drawing=false; initializes a new variable we will use to know if the user is currently drawing on the canvas
+* Lets pass in the majority of our variables so we can initialize them and use them with event listeners.
+> * let drawing=false; initializes a new variable we will use to know if the user is currently drawing on the canvas.
+> * pixelSize is used to parse pixelSizeInput in to an integer value so it can be used for lineWidth later on.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/4fedde10-c9ac-4b36-ab56-dcf7d75259af)
 
-* Now we can start building out event listeners, based on changes that are made to Pixel.cshtml
+Now we can start building out event listeners, based on changes that are made to Pixel.cshtml.
+* First we will make listeners for mouse events, that set drawing to either true or false.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/868a1a61-fc8e-4a81-bb1d-5fe397d10ae7)
+
+* Now we can add the main drawing event listener.
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/46b4a618-cec2-4a05-8c9b-21e42439d9b2)
