@@ -6,6 +6,12 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 * Basic Understanding of MVC(Model-View-Controller) applications
 * Microsoft Visual Studio 2022
 
+## Learning Outcomes
+* Inserting canvas tags into HTML
+* Using CSS to change the style of the canvas
+* Using Javascript to manipulate canvas pixels, change colors and fill canvas
+* Using Javascript to save your drawing as a PNG image to your local computer
+
 ## Table of Contents
 * Tutorial Overview
 * Getting Started
