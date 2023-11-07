@@ -39,6 +39,12 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 
      ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ccdec658-0413-4fc8-ac82-1737a68222a1)
 
+Add the following code:
+
+      <li class="nav-item">
+          <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+      </li>
+
 * Add a Link in the Views/Shared/_Layout.cshtml
 
      ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
