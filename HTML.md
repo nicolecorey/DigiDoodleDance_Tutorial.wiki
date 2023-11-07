@@ -4,7 +4,7 @@
 
 <div class="text-center">
     <div>
-        <h1>Pixel Art Creator</h1>
+        `<h1>Pixel Art Creator</h1>`
 
         <h2>Pick A Color</h2>
         <input type="color" id="colorPicker">
