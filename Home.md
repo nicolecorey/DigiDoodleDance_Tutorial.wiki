@@ -104,7 +104,9 @@ Save all the changes made and test the app. It should look like this on the Pixe
 
 [Pixel Robot](https://media.discordapp.net/attachments/1166481415186161716/1171562645166497792/Untitled.png?ex=655d21bd&is=654aacbd&hm=314383960f7f67f08805124346a2242611fff8226a57a6a534edc729a940c811&=&width=600&height=600)
 
-
+# Test Your Knowledge
+*Please take a moment to take this short assessment to test your understanding of the DigiDoodleDance app
+! https://docs.google.com/forms/d/1EMvdvu7Wb_VxML7ebFU5Chazdzswz5X1Mjv-xpHnqdM/edit
 
 ## Resources and References
 
