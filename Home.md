@@ -23,6 +23,7 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 ## Getting Started
 * First you will need to go to http://github.com/nicolecorey/DigiDoodleDance_Tutorial.
 * Go to the code section of this repository and download a ZIP file of the tutorial.
+
 ![Screenshot 2023-10-31 194923](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/0f6e2442-381f-46a1-b88e-215b3d0d100c)
 
 * Extract the files, then open the Project solution in Visual Studio.
@@ -39,6 +40,7 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 
 **Optional*** - Adding the font-awesome library to the App
 * Add the Client side library to the application.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5d8cbc6d-3e7f-45a3-b1fd-5381d308ddd8)
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
 
