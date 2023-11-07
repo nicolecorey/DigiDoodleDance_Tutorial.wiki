@@ -29,22 +29,26 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 
 * Note - The View for Pixel has been added, but there is nothing set up to view the page yet.
 * Add Pixel view to to Controllers/HomeController.cs.
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ccdec658-0413-4fc8-ac82-1737a68222a1)
+
+     ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ccdec658-0413-4fc8-ac82-1737a68222a1)
 
 * Add a Link in the Views/Shared/_Layout.cshtml
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
 
-Optional* - Adding the font-awesome library to the App
+     ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
+
+**Optional*** - Adding the font-awesome library to the App
 * Add the Client side library to the application.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5d8cbc6d-3e7f-45a3-b1fd-5381d308ddd8)
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/bca8c4b9-3be3-42e9-9579-0d999b5d52ad)
 
 * Add link reference to the new font-awesome library.
-![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
+
+     ![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
 
 ## Adding the HTML Canvas Element
 * Edit the Views/Home/Pixel.cshtml and add in a canvas element - Give it an id so we have something to pass into the JavaScript function, set height and width, and add a border.
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
+
+     ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
 
 * Let's add the rest of the HTML elements that contain id's and values for the various changeable items on the Canvas.
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
@@ -94,6 +98,13 @@ Now we can start building out event listeners, based on changes that are made to
 
 Save all the changes made and test the app. It should look like this on the Pixel Art page.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/65baf4a4-1696-4b21-9f0b-a136b089b15e)
+
+# Adding Styling/CSS
+* To add styling and CSS to the page, you will first need to download this image.
+
+[Pixel Robot](https://media.discordapp.net/attachments/1166481415186161716/1171562645166497792/Untitled.png?ex=655d21bd&is=654aacbd&hm=314383960f7f67f08805124346a2242611fff8226a57a6a534edc729a940c811&=&width=600&height=600)
+
+
 
 ## Resources and References
 
