@@ -101,9 +101,16 @@ Save all the changes made and test the app. It should look like this on the Pixe
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/65baf4a4-1696-4b21-9f0b-a136b089b15e)
 
 # Adding Styling/CSS
-* To add styling and CSS to the page, you will first need to download this image.
+* To add styling and CSS to the page,  you will need to add the Robot.png to the Index.cshtml page.
 
 [Pixel Robot](https://media.discordapp.net/attachments/1166481415186161716/1171562645166497792/Untitled.png?ex=655d21bd&is=654aacbd&hm=314383960f7f67f08805124346a2242611fff8226a57a6a534edc729a940c811&=&width=600&height=600)
+
+Add the following code to the Index.cshtml page:
+
+<div class="center">
+
+    <img src="~/images/Robot.png" alt="Robot painting" style="width:500px;height:500px;" />
+    </div>
 
 # Test Your Knowledge
 * Please take a moment to take this 10 question quiz to assess your knowledge of the DigiDoodleDance app. This quiz is made up of multiple choice and true/false questions.
