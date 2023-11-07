@@ -49,6 +49,10 @@ Add the following code:
 
      ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/ad5c67d2-f47a-470d-92b5-274a88351d06)
 
+Add the following code:
+
+     <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.ss" />
+
 **Optional*** - Adding the font-awesome library to the App
 * Add the Client side library to the application.
 
