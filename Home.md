@@ -1,5 +1,5 @@
-Welcome to the DigiDoodleDance Tutorial! 
-DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a few functions included.
+`Welcome to the DigiDoodleDance Tutorial! `
+`DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a few functions included.`
 
 ## Requirements for Tutorial
 * Basic Understanding of HTML/CSS & JavaScript
