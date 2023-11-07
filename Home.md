@@ -41,9 +41,11 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 
 Add the following code:
 
-      <li class="nav-item">
-          <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-      </li>
+      public IActionResult Pixel()
+        {
+
+            return View();
+        }
 
 * Add a Link in the Views/Shared/_Layout.cshtml
 
@@ -51,7 +53,9 @@ Add the following code:
 
 Add the following code:
 
-     <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.ss" />
+     <li class="nav-item">
+          <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Pixel">Pixel Art</a>
+      </li>
 
 **Optional*** - Adding the font-awesome library to the App
 * Add the Client side library to the application.
@@ -63,10 +67,22 @@ Add the following code:
 
      ![Screenshot 2023-11-05 154822](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/cc86cb1d-e296-46d8-9b5b-42226e0edb7a)
 
+Add the following code:
+
+     <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.ss" />     
+
 ## Adding the HTML Canvas Element
 * Edit the Views/Home/Pixel.cshtml and add in a canvas element - Give it an id so we have something to pass into the JavaScript function, set height and width, and add a border.
 
      ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
+
+Add the following code:
+
+      
+     <h1>Pixel Art Creator</h1>
+     <h2>Design Canvas</h2>
+
+     <canvas id="pixelCanvas" style=" width:400px; height:400px; border:2px solid black;"></canvas>
 
 * Let's add the rest of the HTML elements that contain id's and values for the various changeable items on the Canvas.
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
