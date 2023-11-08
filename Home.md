@@ -90,16 +90,63 @@ Add the following code:
 > * The colorPicker input will change the selected color when the input is changed.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
+Add the following code:
+     
+     <h2>Pick A Color</h2>
+        <input type="color" id="colorPicker">
+
+        <h2>Design Canvas</h2>
+        <label for="pixelSize">Pixel Size:</label>
+        <input type="range" id="pixelSize" min="1" max="10" value="2">
+
+        <button id="clearCanvasButton" class=" bg-transparent">
+            <i class="fa-solid fa-trash-can"></i>
+        </button>
+
+        <button id="fillCanvasButton" class=" bg-transparent">
+            <i class= "fa-solid fa-fill"></i>
+        </button>
+        <br/>
+
+        <canvas id="pixelCanvas" width="400" height="400"></canvas>
+
+        <div>
+            <input type="text" id="dataInput" placeholder="Enter Name">
+            <button id="saveButton">Save Canvas</button>
+            <script src="~/Images"></script>
+        </div>
+
+
+    </div>
+
+        <div>
+            <input type="text" id="dataInput" placeholder="Enter data">
+            <button id="saveButton">Save Data</button>
+            <script src="~/Images"></script>
+        </div>
+
 ## Manipulating Canvas Element with JavaScript
 
 Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners in the wwwroot/js/site.js page.
 * Lets start with a function called makeGrid(), where we will end up adding everything that will happen in the canvas.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fbef93fc-9a5b-4383-b983-383de9b87bdd)
 
+Add the following code:
+
+     ﻿function makeGrid() {
+
+     }
+
 * Lets pass in the majority of our variables so we can initialize them and use them with event listeners.
 > * let drawing=false; initializes a new variable we will use to know if the user is currently drawing on the canvas.
 > * pixelSize is used to parse pixelSizeInput in to an integer value so it can be used for lineWidth later on.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/4fedde10-c9ac-4b36-ab56-dcf7d75259af)
+
+Add the following code:
+
+     let drawing = false; // Initialize the drawing state
+
+     let pixelSize = parseInt(pixelSizeInput.value);
 
 ### Drawing Functionality
 
@@ -107,43 +154,104 @@ Now we can start building out event listeners, based on changes that are made to
 * First we will make listeners for mouse events, that set drawing to either true or false.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/868a1a61-fc8e-4a81-bb1d-5fe397d10ae7)
 
+Add the following code:
+
+     // Listen for mouse down event to start drawing
+    canvas.addEventListener('mousedown', () => {
+        drawing = true;
+    });
+
+    // Listen for mouse up event to stop drawing and reset path
+    canvas.addEventListener('mouseup', () => {
+        drawing = false;
+        ctx.beginPath();
+    });
+
+
 * Now we can add the main drawing event listener.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/46b4a618-cec2-4a05-8c9b-21e42439d9b2)
+
+Add the following code:
+
+     // Listen for mouse move to draw when the mouse is down
+    canvas.addEventListener('mousemove', (event) => {
+        if (!drawing) return; // Exit the function if not currently drawing
+        ctx.strokeStyle = colorPicker.value; // Set the stroke color to the selected color
+        ctx.lineWidth = pixelSize; // Set the line width to the specified pixel size
+        ctx.lineCap = 'round'; // Set the line cap style to 'round' for smooth edges
+        ctx.lineTo(event.clientX - canvas.offsetLeft, event.clientY - canvas.offsetTop); // Draw a line to the current mouse position
+        ctx.stroke(); // Perform the actual drawing
+        ctx.beginPath(); // Begin a new drawing path
+        ctx.moveTo(event.clientX - canvas.offsetLeft, event.clientY - canvas.offsetTop); // Move the drawing cursor to the new position
+    });
+
 
 ### Pixel Size Functionality
 
 * To make the size change when the input changes, we must make an even listener for that input.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1add0ba3-eaae-4e99-8e7d-2ca1fcf6b796)
 
+Add the following code:
+     
+     // Listen for changes in the pixel size input
+    pixelSizeInput.addEventListener("input", () => {
+        pixelSize = parseInt(pixelSizeInput.value); // Update the pixel size
+    });
+
 ### Clear Functionality
 * To clear the canvas, we will get an event listener for the Trash icon button, and when it is clicked we will fill the canvas with white.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1dc7168c-be1e-469d-8aab-3129ca80e47c)
+
+Add the following code:
+
+     // Trash Can button in Pixel
+    clearCanvasButton.addEventListener('click', () => {
+        // Clear the canvas by filling it with a white background
+        ctx.fillStyle = 'white';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+    });
 
 ### Fill Functionality
 * To fill, we will do basically the same thing as for clear, but we want to fill it with the currently selected color.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5b020aa1-002e-4923-bf54-4388b3a24898)
 
+Add the following code:
+
+     fillCanvasButton.addEventListener('click', () => {
+        // Fill canvas with chosen color background
+        ctx.fillStyle = colorPicker.value;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+    });
+
 ### Save Functionality
 * To save the canvas as an image locally, you have to do a few things to convert it and save it, the processes are explained in the comments of the following image.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/174c5c81-6129-4812-8e47-39f611036e0f)
 
+Add the following code:
+
+     document.getElementById('saveButton').addEventListener('click', () => {
+        const dataURL = canvas.toDataURL('image/png'); // Convert the canvas content to a data URL in PNG format
+        const downloadLink = document.createElement('a'); // Create an anchor element for downloading
+        const dataInput = document.getElementById('dataInput'); // Get a reference to the input field
+        const inputData = dataInput.value; // Get the user-entered name from the input field
+        if (inputData.trim() === '') {
+            alert('Please enter a name before saving.'); // Show an alert if the name is empty
+            return; // Exit the function to prevent saving with an empty name
+        }
+        downloadLink.href = dataURL; // Set the anchor's href to the canvas data URL
+        downloadLink.download = inputData + '.png'; // Set the download attribute with the user-entered name and file extension
+        downloadLink.click(); // Trigger a click event on the anchor to initiate the download
+    });
 * Now call makeGrid() below the function to initialize the function when the page is loaded.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1837164a-f2b7-481e-8fa9-4f797944421d)
 
+Add the following code:
+
+     // Call makeGrid to initialize the drawing functionality
+     makeGrid();
+
 Save all the changes made and test the app. It should look like this on the Pixel Art page.
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/65baf4a4-1696-4b21-9f0b-a136b089b15e)
-
-# Adding Styling/CSS
-* To add styling and CSS to the page,  you will need to add the Robot.png to the Index.cshtml page.
-
-[Pixel Robot](https://media.discordapp.net/attachments/1166481415186161716/1171562645166497792/Untitled.png?ex=655d21bd&is=654aacbd&hm=314383960f7f67f08805124346a2242611fff8226a57a6a534edc729a940c811&=&width=600&height=600)
-
-Add the following code to the Index.cshtml page:
-
-<div class="center">
-
-    <img src="~/images/Robot.png" alt="Robot painting" style="width:500px;height:500px;" />
-    </div>
 
 # Test Your Knowledge
 * Please take a moment to take this 10 question quiz to assess your knowledge of the DigiDoodleDance app. This quiz is made up of multiple choice and true/false questions.
