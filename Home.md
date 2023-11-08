@@ -75,16 +75,6 @@ Add the following code:
 ## Adding the HTML & Canvas Elements
 * Edit the Views/Home/Pixel.cshtml and add in the basis for our HTML page 
 
-     ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
-
-Add the following code:
-
-      
-     <h1>Pixel Art Creator</h1>
-     <h2>Design Canvas</h2>
-
-     <canvas id="pixelCanvas" style=" width:400px; height:400px; border:2px solid black;"></canvas>
-
 * Let's add the rest of the HTML elements that contain id's and values for the various changeable items on the Canvas.
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
 > * The pixelSize input will change whenever the input bar is changed.
