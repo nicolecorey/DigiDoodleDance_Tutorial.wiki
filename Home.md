@@ -81,7 +81,7 @@ Add the following code:
 > * The colorPicker input will change the selected color when the input is changed.
 
 Add the following code to the div on the page:
-     <h1>Pixel Art Creator</h1>
+     <h2>Pixel Art Creator</h2>
      <h2>Pick A Color</h2>
         <input type="color" id="colorPicker">
 
