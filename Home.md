@@ -82,7 +82,7 @@ Add the following code:
 
 Add the following code to the div on the page:
 
-     <h1>Pixel Art Creator</h2>
+     <h1>Pixel Art Creator</h1>
      <h2>Pick A Color</h2>
         <input type="color" id="colorPicker">
 
