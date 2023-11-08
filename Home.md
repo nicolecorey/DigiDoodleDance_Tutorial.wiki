@@ -32,6 +32,7 @@ DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a f
 ![Screenshot 2023-10-31 194923](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/0f6e2442-381f-46a1-b88e-215b3d0d100c)
 
 * Extract the files, then open the Project solution in Visual Studio.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/7d975018-d8eb-4b98-b044-f3324bc1018c)
 
 * Note - The View for Pixel has been added, but there is nothing set up to view the page yet.
@@ -88,6 +89,7 @@ Add the following code:
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
 > * The pixelSize input will change whenever the input bar is changed.
 > * The colorPicker input will change the selected color when the input is changed.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
 Add the following code:
@@ -129,6 +131,7 @@ Add the following code:
 
 Now that we have some variables to pass into JavaScript, lets start building out the function with event listeners in the wwwroot/js/site.js page.
 * Lets start with a function called makeGrid(), where we will end up adding everything that will happen in the canvas.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/fbef93fc-9a5b-4383-b983-383de9b87bdd)
 
 Add the following code:
@@ -140,6 +143,7 @@ Add the following code:
 * Lets pass in the majority of our variables so we can initialize them and use them with event listeners.
 > * let drawing=false; initializes a new variable we will use to know if the user is currently drawing on the canvas.
 > * pixelSize is used to parse pixelSizeInput in to an integer value so it can be used for lineWidth later on.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/4fedde10-c9ac-4b36-ab56-dcf7d75259af)
 
 Add the following code:
@@ -152,6 +156,7 @@ Add the following code:
 
 Now we can start building out event listeners, based on changes that are made to Pixel.cshtml.
 * First we will make listeners for mouse events, that set drawing to either true or false.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/868a1a61-fc8e-4a81-bb1d-5fe397d10ae7)
 
 Add the following code:
@@ -169,6 +174,7 @@ Add the following code:
 
 
 * Now we can add the main drawing event listener.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/46b4a618-cec2-4a05-8c9b-21e42439d9b2)
 
 Add the following code:
@@ -189,6 +195,7 @@ Add the following code:
 ### Pixel Size Functionality
 
 * To make the size change when the input changes, we must make an even listener for that input.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1add0ba3-eaae-4e99-8e7d-2ca1fcf6b796)
 
 Add the following code:
@@ -200,6 +207,7 @@ Add the following code:
 
 ### Clear Functionality
 * To clear the canvas, we will get an event listener for the Trash icon button, and when it is clicked we will fill the canvas with white.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1dc7168c-be1e-469d-8aab-3129ca80e47c)
 
 Add the following code:
@@ -213,6 +221,7 @@ Add the following code:
 
 ### Fill Functionality
 * To fill, we will do basically the same thing as for clear, but we want to fill it with the currently selected color.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5b020aa1-002e-4923-bf54-4388b3a24898)
 
 Add the following code:
@@ -225,6 +234,7 @@ Add the following code:
 
 ### Save Functionality
 * To save the canvas as an image locally, you have to do a few things to convert it and save it, the processes are explained in the comments of the following image.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/174c5c81-6129-4812-8e47-39f611036e0f)
 
 Add the following code:
@@ -243,6 +253,7 @@ Add the following code:
         downloadLink.click(); // Trigger a click event on the anchor to initiate the download
     });
 * Now call makeGrid() below the function to initialize the function when the page is loaded.
+
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/1837164a-f2b7-481e-8fa9-4f797944421d)
 
 Add the following code:
