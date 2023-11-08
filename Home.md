@@ -258,6 +258,18 @@ Save all the changes made and test the app. It should look like this on the Pixe
 
 [DigiDoodleDance Quiz](https://docs.google.com/forms/d/1EMvdvu7Wb_VxML7ebFU5Chazdzswz5X1Mjv-xpHnqdM/edit)
 
+# Quick Assessment of Learning Outcomes
+
+### What is a canvas tag in HTML?
+> A canvas tag is essentially a container to be scripted into (usually with Javascript). If you look at the canvas tag in our app, it only has an ID and canvas size. All the functionality of the pixel art creator comes from the Javascript in the site.js file.
+
+### How do you use Javascript to manipulate the canvas tag?
+> addEventListener is used to detect mouse movement. When the mouse is down, drawing is set to true. When the mouse is up, drawing is set to false and the drawing path is reset. When the mouse is down but drawing is not currently taking place, the user is able to choose values such as stroke size and color. pixelSize and colorPicker is assigned values based on user input.
+
+### How is Javascript used to save your drawing to your local computer?
+> addEventListener is waiting for a click on the saveButton. When it detects the click, it takes the name the user has created for their image (dataInput.value) and adds .png to the input. downloadLink triggers a download to the user’s local computer when the saveButton is clicked.
+
+
 ## Resources and References
 
 W3Schools - https://www.w3schools.com/js/default.asp
