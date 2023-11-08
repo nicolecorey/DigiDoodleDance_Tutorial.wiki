@@ -1,5 +1,5 @@
-Welcome to the DigiDoodleDance Tutorial! `
-DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a few functions included.`
+Welcome to the DigiDoodleDance Tutorial! 
+DigiDoodleDance is a pixel art creator using HTML canvas and JavaScript with a few functions included.
 
 ## Requirements for Tutorial
 * Basic Understanding of HTML/CSS & JavaScript
@@ -107,7 +107,7 @@ Add the following code to the div on the page:
             <i class= "fa-solid fa-fill"></i>
         </button>
         <br/>
-
+        //canvas element here
         <div>
             <input type="text" id="dataInput" placeholder="Enter Name">
             <button id="saveButton">Save Canvas</button>
