@@ -75,7 +75,7 @@ Add the following code:
 ## Adding the HTML & Canvas Elements
 * Edit the Views/Home/Pixel.cshtml and add in the basis for our HTML page 
 
-* Let's add the rest of the HTML elements that contain id's and values for the various changeable items on the Canvas.
+* Let's add the  HTML elements that with id's for the various changeable items on the Canvas.
 > * The buttons will use a JavaScript click function to do various functions depending on the button clicked.
 > * The pixelSize input will change whenever the input bar is changed.
 > * The colorPicker input will change the selected color when the input is changed.
