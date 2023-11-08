@@ -72,8 +72,8 @@ Add the following code:
 
      <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.ss" />     
 
-## Adding the HTML Canvas Element
-* Edit the Views/Home/Pixel.cshtml and add in a canvas element - Give it an id so we have something to pass into the JavaScript function, set height and width, and add a border.
+## Adding the HTML & Canvas Elements
+* Edit the Views/Home/Pixel.cshtml and add in the basis for our HTML page 
 
      ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/5bc46cf9-236f-4032-8f79-5354635986d9)
 
@@ -114,8 +114,11 @@ Add the following code to the div on the page:
             <script src="~/Images"></script>
         </div>
 
+* Lets add in the canvas element - Give it an id so we have something to pass into the JavaScript function, set height and width, and add a border.
 
-     
+Add in the following code:
+
+     <canvas id="pixelCanvas" style=" width:400px; height:400px; border:2px solid black;"></canvas>
 
 * The finished HTML for Pixel.cshtml should look like the following:
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
