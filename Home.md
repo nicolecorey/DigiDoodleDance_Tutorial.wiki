@@ -70,7 +70,7 @@ Add the following code:
 
 Add the following code:
 
-     <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.ss" />     
+     <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.css" />     
 
 ## Adding the HTML & Canvas Elements
 * Edit the Views/Home/Pixel.cshtml and add in the basis for our HTML page 
