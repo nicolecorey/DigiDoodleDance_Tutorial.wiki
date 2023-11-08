@@ -90,8 +90,8 @@ Add the following code:
 > * The pixelSize input will change whenever the input bar is changed.
 > * The colorPicker input will change the selected color when the input is changed.
 
-Add the following code:
-     
+Add the following code to the div on the page:
+      
      <h2>Pick A Color</h2>
         <input type="color" id="colorPicker">
 
@@ -115,13 +115,8 @@ Add the following code:
         </div>
 
 
-    </div>
+     
 
-        <div>
-            <input type="text" id="dataInput" placeholder="Enter data">
-            <button id="saveButton">Save Data</button>
-            <script src="~/Images"></script>
-        </div>
 * The finished HTML for Pixel.cshtml should look like the following:
 ![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
