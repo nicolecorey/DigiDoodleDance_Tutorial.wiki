@@ -146,9 +146,21 @@ Add the following code:
 
 Add the following code:
 
-     let drawing = false; // Initialize the drawing state
+     
 
-     let pixelSize = parseInt(pixelSizeInput.value);
+    const canvas = document.getElementById("pixelCanvas"); // Get the canvas element
+
+    const ctx = canvas.getContext("2d"); // Get the 2D drawing context
+
+    const colorPicker = document.getElementById("colorPicker"); // Get the color picker input
+
+    const pixelSizeInput = document.getElementById("pixelSize"); // Get the pixel size input
+
+    let drawing = false; // Initialize the drawing state
+
+    // Initialize pixel size
+    let pixelSize = parseInt(pixelSizeInput.value);
+
 
 ### Drawing Functionality
 
