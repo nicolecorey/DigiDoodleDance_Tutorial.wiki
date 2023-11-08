@@ -90,8 +90,6 @@ Add the following code:
 > * The pixelSize input will change whenever the input bar is changed.
 > * The colorPicker input will change the selected color when the input is changed.
 
-![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
-
 Add the following code:
      
      <h2>Pick A Color</h2>
@@ -110,8 +108,6 @@ Add the following code:
         </button>
         <br/>
 
-        <canvas id="pixelCanvas" width="400" height="400"></canvas>
-
         <div>
             <input type="text" id="dataInput" placeholder="Enter Name">
             <button id="saveButton">Save Canvas</button>
@@ -126,6 +122,8 @@ Add the following code:
             <button id="saveButton">Save Data</button>
             <script src="~/Images"></script>
         </div>
+* The finished HTML for Pixel.cshtml should look like the following:
+![image](https://github.com/nicolecorey/DigiDoodleDance_Tutorial/assets/77303150/f3795bf9-3f30-4065-a944-e49beefad514)
 
 ## Manipulating Canvas Element with JavaScript
 
