@@ -266,7 +266,7 @@ Save all the changes made and test the app. It should look like this on the Pixe
 # Test Your Knowledge
 * Please take a moment to take this 10 question quiz to assess your knowledge of the DigiDoodleDance app. This quiz is made up of multiple choice and true/false questions.
 
-[DigiDoodleDance Quiz](https://docs.google.com/forms/d/1EMvdvu7Wb_VxML7ebFU5Chazdzswz5X1Mjv-xpHnqdM/edit)
+[DigiDoodleDance Quiz](https://forms.gle/hyiZghqTyxkVbyYP7)
 
 # Quick Assessment of Learning Outcomes
 
